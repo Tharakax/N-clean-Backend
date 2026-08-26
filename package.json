@@ -1,0 +1,19 @@
+{
+  "name": "nclean-cleaning-tracker",
+  "version": "1.0.0",
+  "description": "N-CLEAN - Full-stack MERN Cleaning Tracker",
+  "scripts": {
+    "start": "node server/src/index.js",
+    "build": "npm install --prefix server && npm install --prefix client && npm run build --prefix client",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "install:all": "npm install --prefix server && npm install --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": ["mern", "cleaning-tracker"],
+  "author": "",
+  "license": "ISC"
+}
